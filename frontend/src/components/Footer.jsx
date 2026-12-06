@@ -4,22 +4,22 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-center gap-1 text-sm text-gray-500 dark:text-gray-400">
         <span>Built by</span>
         <a
-          href="https://mohossam.netlify.app/"
+          href="https://www.linkedin.com/in/ahmedhossam15/"
           target="_blank"
           rel="noopener noreferrer"
           className="font-medium text-primary-600 dark:text-primary-400 hover:underline"
         >
-          Mohamed Hossam
+          Ahmed Hossam
         </a>
-        <span className="hidden sm:inline">&</span>
+        <span className="hidden sm:inline">&&</span>
         <span className="sm:hidden">&amp;</span>
         <a
-          href="https://www.linkedin.com/in/mrwan-islam-77ba27380/"
+          href=""
           target="_blank"
           rel="noopener noreferrer"
           className="font-medium text-primary-600 dark:text-primary-400 hover:underline"
         >
-          Marwan Islam
+          Basmala Fawzy
         </a>
       </div>
     </footer>
